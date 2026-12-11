@@ -329,16 +329,6 @@
       "experience": 1.5,
       "confidence": 30,
       "frequency": "weekly"
-    },
-    {
-      "name": "Coding agents",
-      "type": "process",
-      "category": "process-tooling",
-      "interesting": "true",
-      "collaborated": "false",
-      "experience": 1.5,
-      "confidence": 65,
-      "frequency": "daily"
     }
   ]
 }
