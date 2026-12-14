@@ -2,77 +2,61 @@
   "skills": [
     {
       "name": "HTML",
-      "type": "technical",
       "category": "languages",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5.5,
+      "experience": 6,
       "confidence": 95,
       "frequency": "daily"
     },
     {
-      "name": "Python",
-      "type": "technical",
+      "name": "Java",
       "category": "languages",
       "interesting": "true",
-      "collaborated": "false",
-      "experience": 0.25,
-      "confidence": 10,
+      "collaborated": "true",
+      "experience": 1,
+      "confidence": 15,
       "frequency": "monthly"
     },
     {
-      "name": "Java",
-      "type": "technical",
-      "category": "languages",
-      "interesting": "true",
-      "collaborated": "true",
-      "experience": 0.5,
-      "confidence": 15,
-      "frequency": "weekly"
-    },
-    {
       "name": "CSS",
-      "type": "technical",
       "category": "languages",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 5.5,
+      "experience": 6,
       "confidence": 85,
       "frequency": "daily"
     },
     {
       "name": "JavaScript",
-      "type": "technical",
       "category": "languages",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 4.75,
+      "experience": 5.5,
       "confidence": 65,
       "frequency": "daily"
     },
     {
       "name": "TypeScript",
-      "type": "technical",
       "category": "languages",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5,
+      "experience": 5.5,
       "confidence": 60,
       "frequency": "daily"
     },
+
     {
       "name": "React",
-      "type": "technical",
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 5.25,
+      "experience": 6,
       "confidence": 70,
       "frequency": "daily"
     },
     {
       "name": "React Native",
-      "type": "technical",
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "true",
@@ -82,7 +66,6 @@
     },
     {
       "name": "Vue.js",
-      "type": "technical",
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "false",
@@ -92,7 +75,6 @@
     },
     {
       "name": "Next.js",
-      "type": "technical",
       "category": "frameworks-libraries",
       "interesting": "true",
       "collaborated": "true",
@@ -102,77 +84,90 @@
     },
     {
       "name": "Gatsby",
-      "type": "technical",
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 3,
+      "experience": 3.5,
       "confidence": 75,
       "frequency": "daily"
     },
+
     {
       "name": "Node.js",
-      "type": "technical",
       "category": "backend-data",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 3,
+      "experience": 3.5,
       "confidence": 30,
       "frequency": "monthly"
     },
     {
+      "name": "Contentful",
+      "category": "backend-data",
+      "interesting": "false",
+      "collaborated": "true",
+      "experience": 4,
+      "confidence": 85,
+      "frequency": "weekly"
+    },
+    {
       "name": "REST API",
-      "type": "technical",
       "category": "backend-data",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5,
+      "experience": 5.5,
       "confidence": 45,
       "frequency": "monthly"
     },
     {
       "name": "Postgres",
-      "type": "technical",
       "category": "backend-data",
       "interesting": "true",
       "collaborated": "false",
-      "experience": 1,
-      "confidence": 20,
+      "experience": 1.5,
+      "confidence": 10,
       "frequency": "monthly"
     },
-    {
-      "name": "TanStack Query",
-      "type": "technical",
-      "category": "backend-data",
-      "interesting": "true",
-      "collaborated": "true",
-      "experience": 5.25,
-      "confidence": 50,
-      "frequency": "weekly"
-    },
+
     {
       "name": "Docker",
-      "type": "technical",
-      "category": "backend-data",
+      "category": "infra",
       "interesting": "true",
       "collaborated": "false",
       "experience": 0.5,
       "confidence": 12,
-      "frequency": "monthly"
+      "frequency": "weekly"
     },
     {
       "name": "Kubernetes",
-      "type": "technical",
-      "category": "backend-data",
+      "category": "infra",
       "interesting": "true",
       "collaborated": "false",
-      "experience": 0.5,
+      "experience": 1,
       "confidence": 5,
       "frequency": "monthly"
     },
     {
+      "name": "AWS",
+      "category": "infra",
+      "interesting": "true",
+      "collaborated": "true",
+      "experience": 3.5,
+      "confidence": 25,
+      "frequency": "weekly"
+    },
+    {
+      "name": "Datadog",
+      "category": "infra",
+      "interesting": "false",
+      "collaborated": "true",
+      "experience": 3.5,
+      "confidence": 35,
+      "frequency": "daily"
+    },
+
+    {
       "name": "Cypress",
-      "type": "technical",
       "category": "testing",
       "interesting": "false",
       "collaborated": "true",
@@ -182,153 +177,114 @@
     },
     {
       "name": "Testing Library",
-      "type": "technical",
       "category": "testing",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 3,
+      "experience": 3.5,
       "confidence": 40,
       "frequency": "weekly"
     },
-    {
-      "name": "git",
-      "type": "technical",
-      "category": "technical-tooling",
-      "interesting": "true",
-      "collaborated": "true",
-      "experience": 5.5,
-      "confidence": 74,
-      "frequency": "daily"
-    },
+
     {
       "name": "CircleCI",
-      "type": "technical",
-      "category": "technical-tooling",
+      "category": "ci-cd",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 3,
-      "confidence": 55,
+      "experience": 3.5,
+      "confidence": 60,
       "frequency": "daily"
-    },
-    {
-      "name": "AWS",
-      "type": "technical",
-      "category": "technical-tooling",
-      "interesting": "true",
-      "collaborated": "true",
-      "experience": 3,
-      "confidence": 25,
-      "frequency": "weekly"
     },
     {
       "name": "GitHub Actions",
-      "type": "technical",
-      "category": "technical-tooling",
+      "category": "ci-cd",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 2,
+      "experience": 2.5,
       "confidence": 60,
       "frequency": "monthly"
     },
+
     {
-      "name": "Datadog",
-      "type": "technical",
-      "category": "technical-tooling",
-      "interesting": "false",
-      "collaborated": "true",
-      "experience": 3,
-      "confidence": 35,
-      "frequency": "daily"
-    },
-    {
-      "name": "Contentful",
-      "type": "technical",
-      "category": "backend-data",
-      "interesting": "false",
-      "collaborated": "true",
-      "experience": 3.5,
-      "confidence": 85,
-      "frequency": "weekly"
-    },
-    {
-      "name": "Package management",
-      "type": "technical",
-      "category": "technical-tooling",
+      "name": "package management",
+      "category": "tools",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5,
+      "experience": 6,
       "confidence": 35,
       "frequency": "weekly"
     },
     {
-      "name": "Test-Driven Development",
-      "type": "process",
+      "name": "Git",
+      "category": "tools",
+      "interesting": "true",
+      "collaborated": "true",
+      "experience": 6,
+      "confidence": 74,
+      "frequency": "daily"
+    },
+
+    {
+      "name": "test-driven development",
       "category": "practices",
       "interesting": "true",
       "collaborated": "false",
       "experience": 0.5,
-      "confidence": 45,
+      "confidence": 25,
       "frequency": "daily"
     },
     {
-      "name": "Agile methods",
-      "type": "process",
+      "name": "agile methodologies",
       "category": "practices",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5.25,
-	"confidence": 82.5,
+      "experience": 6,
+      "confidence": 82.5,
       "frequency": "daily"
     },
     {
-      "name": "Pair and mob programming",
-      "type": "process",
+      "name": "pair and mob programming",
       "category": "practices",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 2,
+      "experience": 2.5,
       "confidence": 55,
       "frequency": "weekly"
     },
     {
-      "name": "Accessibility",
-      "type": "process",
+      "name": "accessibility",
       "category": "practices",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 4.5,
+      "experience": 5.5,
       "confidence": 80,
       "frequency": "daily"
     },
     {
-      "name": "CI/CD",
-      "type": "process",
-      "category": "process-tooling",
-      "interesting": "true",
-      "collaborated": "true",
-      "experience": 5,
-      "confidence": 52.5,
-      "frequency": "daily"
-    },
-    {
-      "name": "Incident response",
-      "type": "process",
-      "category": "process-tooling",
+      "name": "incident response",
+      "category": "practices",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 1.5,
+      "experience": 2,
       "confidence": 40,
       "frequency": "weekly"
     },
     {
-      "name": "Observability",
-      "type": "process",
-      "category": "process-tooling",
+      "name": "observability",
+      "category": "practices",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 1.5,
+      "experience": 2,
       "confidence": 30,
       "frequency": "weekly"
+    },
+    {
+      "name": "AI-assisted coding",
+      "category": "practices",
+      "interesting": "true",
+      "collaborated": "true",
+      "experience": 2,
+      "confidence": 50,
+      "frequency": "daily"
     }
   ]
 }

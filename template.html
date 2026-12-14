@@ -51,6 +51,7 @@
                 <span>4</span>
                 <span>5</span>
                 <span>6</span>
+                <span>7</span>
               </div>
             </div>
             <div class="axis-label y-label">
@@ -76,14 +77,14 @@
               </li>
               {{#each skills}}
               <li
-                class="skill {{type}}"
+                class="skill"
                 data-name="{{name}}"
                 data-category="{{category}}"
                 data-interesting="{{interesting}}"
                 data-collaborated="{{collaborated}}"
                 style="--x: {{experience}}; --y: {{confidence}}"
               >
-                <div class="{{frequency}} {{type}}" aria-hidden="true"></div>
+                <div class="{{frequency}}" aria-hidden="true"></div>
                 <div class="skill-details-container">
                   <span>{{name}}</span>
                   <span class="sr-only">,</span>
@@ -104,9 +105,9 @@
           <div class="legend">
             <ul>
               <li class="legend-item">
-                <div class="daily"></div>
-                <span class="sr-only">Large circle</span>
-                Daily activity
+                <div class="monthly"></div>
+                <span class="sr-only">Small circle</span>
+                Monthly activity
               </li>
               <li class="legend-item">
                 <div class="weekly"></div>
@@ -114,9 +115,9 @@
                 Weekly activity
               </li>
               <li class="legend-item">
-                <div class="monthly"></div>
-                <span class="sr-only">Small circle</span>
-                Monthly activity
+                <div class="daily"></div>
+                <span class="sr-only">Large circle</span>
+                Daily activity
               </li>
             </ul>
           </div>
@@ -136,99 +137,97 @@
               </button>
             </div>
           </div>
-          <div class="fieldsets-container">
-            <fieldset>
-              <legend class="process">Process</legend>
-              <div>
-                <input
-                  id="practices"
-                  class="sr-only"
-                  type="checkbox"
-                  name="process-category"
-                  value="practices"
-                />
-                <label for="practices">Practices</label>
-                <input
-                  id="process-tooling"
-                  class="sr-only"
-                  type="checkbox"
-                  name="process-category"
-                  value="process-tooling"
-                />
-                <label for="process-tooling">Tooling</label>
-              </div>
-            </fieldset>
-            <fieldset>
-              <legend class="technical">Technical</legend>
-              <div>
-                <input
-                  id="languages"
-                  class="sr-only"
-                  type="checkbox"
-                  name="technical-category"
-                  value="languages"
-                />
-                <label for="languages">Languages</label>
-                <input
-                  id="frameworks-libraries"
-                  class="sr-only"
-                  type="checkbox"
-                  name="technical-category"
-                  value="frameworks-libraries"
-                />
-                <label for="frameworks-libraries"
-                  >Frameworks and libraries
-                </label>
-                <input
-                  id="backend-data"
-                  class="sr-only"
-                  type="checkbox"
-                  name="technical-category"
-                  value="backend-data"
-                />
-                <label for="backend-data">Backend and data</label>
-                <input
-                  id="testing"
-                  class="sr-only"
-                  type="checkbox"
-                  name="technical-category"
-                  value="testing"
-                />
-                <label for="testing">Testing</label>
-                <input
-                  id="technical-tooling"
-                  class="sr-only"
-                  type="checkbox"
-                  name="technical-category"
-                  value="technical-tooling"
-                />
-                <label for="technical-tooling">Tooling</label>
-              </div>
-            </fieldset>
-            <fieldset id="contextual-filters">
-              <legend class="contextual">Contextual</legend>
-              <div>
-                <input
-                  id="interesting"
-                  class="sr-only"
-                  type="checkbox"
-                  name="contextual-category"
-                  value="interesting"
-                  disabled
-                />
-                <label for="interesting">Extra interesting</label>
-                <input
-                  id="collaborated"
-                  class="sr-only"
-                  type="checkbox"
-                  name="contextual-category"
-                  value="collaborated"
-                  disabled
-                />
-                <label for="collaborated">Collaborated</label>
-              </div>
-            </fieldset>
-          </div>
+          <fieldset>
+            <legend class="sr-only">Skill filters</legend>
+            <div>
+              <input
+                id="languages"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="languages"
+              />
+              <label for="languages">Languages</label>
+              <input
+                id="frameworks-libraries"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="frameworks-libraries"
+              />
+              <label for="frameworks-libraries"
+                >Frameworks and libraries
+              </label>
+              <input
+                id="backend-data"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="backend-data"
+              />
+              <label for="backend-data">Backend and data </label>
+              <input
+                id="testing"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="testing"
+              />
+              <label for="testing">Testing</label>
+              <input
+                id="tools"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="tools"
+              />
+              <label for="tools">Tools</label>
+              <input
+                id="infra"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="infra"
+              />
+              <label for="infra">Infrastructure</label>
+              <input
+                id="ci-cd"
+                class="sr-only"
+                type="checkbox"
+                name="technical-category"
+                value="ci-cd"
+              />
+              <label for="ci-cd">CI/CD</label>
+              <input
+                id="practices"
+                class="sr-only"
+                type="checkbox"
+                name="practice-category"
+                value="practices"
+              />
+              <label for="practices">Practices</label>
+            </div>
+            <div>
+              <input
+                id="interesting"
+                class="sr-only"
+                type="checkbox"
+                name="contextual-category"
+                value="interesting"
+                disabled
+              />
+              <label for="interesting">Extra interesting</label>
+              <input
+                id="collaborated"
+                class="sr-only"
+                type="checkbox"
+                name="contextual-category"
+                value="collaborated"
+                disabled
+              />
+              <label for="collaborated">Collaborated</label>
+            </div>
+          </fieldset>
         </div>
       </section>
 

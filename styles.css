@@ -194,11 +194,14 @@ button:focus-visible {
 button:disabled {
   border: 1px solid #6a7282;
   background-color: var(--gray);
-  color:  #6a7282;
+  color: #6a7282;
   cursor: auto;
 }
 
 fieldset {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 100%;
   border: none;
   padding: 7px;
   background-color: var(--white);
@@ -206,6 +209,10 @@ fieldset {
     0 1px 3px 0 rgb(0 0 0 / 0.1),
     0 1px 2px -1px rgb(0 0 0 / 0.1);
   font-size: 1.7rem;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 legend {
@@ -216,14 +223,6 @@ legend {
   margin-bottom: 3.5px;
   border-radius: 4px;
   background-color: var(--dark-gray);
-}
-
-legend.process {
-  background-color: var(--red);
-}
-
-legend.technical {
-  background-color: var(--green);
 }
 
 fieldset > div {
@@ -270,16 +269,6 @@ input:disabled + label::before {
 
 input:disabled + label {
   color: oklch(55.1% 0.027 264.364);
-}
-
-.fieldsets-container {
-  display: grid;
-  gap: 14px;
-  grid-template-columns: 100%;
-
-  @media (min-width: 1024px) {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }
 
 ul {
@@ -342,16 +331,8 @@ li.skill {
   }
 }
 
-li.skill.technical > div.skill-details-container > span:first-of-type {
+li.skill > div.skill-details-container > span:first-of-type {
   background-color: var(--green);
-
-  @media (min-width: 640px) {
-    background-color: transparent;
-  }
-}
-
-li.skill.process > div.skill-details-container > span:first-of-type {
-  background-color: var(--red);
 
   @media (min-width: 640px) {
     background-color: transparent;
@@ -365,6 +346,7 @@ li.skill > span {
 
 li.skill > div.daily {
   display: none;
+  background-color: var(--green);
 
   @media (min-width: 640px) {
     display: block;
@@ -379,16 +361,9 @@ li.skill > div.daily {
   }
 }
 
-li.skill > div.daily.technical {
-  background-color: var(--green);
-}
-
-li.skill > div.daily.process {
-  background-color: var(--red);
-}
-
 li.skill > div.weekly {
   display: none;
+  background-color: var(--green);
 
   @media (min-width: 640px) {
     display: block;
@@ -403,16 +378,9 @@ li.skill > div.weekly {
   }
 }
 
-li.skill > div.weekly.technical {
-  background-color: var(--green);
-}
-
-li.skill > div.weekly.process {
-  background-color: var(--red);
-}
-
 li.skill > div.monthly {
   display: none;
+  background-color: var(--green);
 
   @media (min-width: 640px) {
     display: block;
@@ -425,14 +393,6 @@ li.skill > div.monthly {
     width: 30px;
     border-radius: 100%;
   }
-}
-
-li.skill > div.monthly.technical {
-  background-color: var(--green);
-}
-
-li.skill > div.monthly.process {
-  background-color: var(--red);
 }
 
 #skills-placeholder {
@@ -493,18 +453,6 @@ li.legend-item > div.monthly {
   border: 1px solid var(--black);
 }
 
-li.legend-item > div.process {
-  height: 14px;
-  width: 14px;
-  background-color: var(--red);
-}
-
-li.legend-item > div.technical {
-  height: 14px;
-  width: 14px;
-  background-color: var(--green);
-}
-
 footer {
   padding: 40px 20px 60px 20px;
   display: flex;
@@ -557,7 +505,7 @@ figure {
   min-height: 28px;
 
   @media (min-width: 640px) {
-    --x-max: 6;
+    --x-max: 7;
     --y-max: 100;
     position: relative;
     width: calc(100% - 42px);

@@ -44,7 +44,7 @@ function applyFilters() {
 
   const activeSkillCategoryFilters = filters.filter(
     (filter) =>
-      (filter.checked === true && filter.name === "process-category") ||
+      (filter.checked === true && filter.name === "practice-category") ||
       (filter.checked === true && filter.name === "technical-category")
   );
 
@@ -146,7 +146,7 @@ function toggleContextualCategoryFilters() {
 
   const activeSkillCategoryFilters = filters.some(
     (filter) =>
-      (filter.checked === true && filter.name === "process-category") ||
+      (filter.checked === true && filter.name === "practice-category") ||
       (filter.checked === true && filter.name === "technical-category")
   );
 

@@ -25,7 +25,6 @@ def process_loops(template, data):
         rendered_items = []
         for item in data[array_name]:
             enriched = dict(item)
-            enriched['type_label'] = item['type'].capitalize()
             enriched['frequency_label'] = item['frequency'].capitalize()
 
             item_html = loop_template
