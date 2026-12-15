@@ -5,7 +5,7 @@
       "category": "languages",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 6,
+      "experience": 5.5,
       "confidence": 95,
       "frequency": "daily"
     },
@@ -23,7 +23,7 @@
       "category": "languages",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 6,
+      "experience": 5.5,
       "confidence": 85,
       "frequency": "daily"
     },
@@ -41,7 +41,7 @@
       "category": "languages",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5.5,
+      "experience": 5.25,
       "confidence": 60,
       "frequency": "daily"
     },
@@ -51,8 +51,8 @@
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 6,
-      "confidence": 70,
+      "experience": 5.5,
+      "confidence": 72.5,
       "frequency": "daily"
     },
     {
@@ -60,7 +60,7 @@
       "category": "frameworks-libraries",
       "interesting": "false",
       "collaborated": "true",
-      "experience": 1.5,
+      "experience": 1,
       "confidence": 45,
       "frequency": "weekly"
     },
@@ -70,7 +70,7 @@
       "interesting": "false",
       "collaborated": "false",
       "experience": 0.25,
-      "confidence": 50,
+      "confidence": 40,
       "frequency": "weekly"
     },
     {
@@ -98,17 +98,8 @@
       "interesting": "true",
       "collaborated": "true",
       "experience": 3.5,
-      "confidence": 30,
+      "confidence": 45,
       "frequency": "monthly"
-    },
-    {
-      "name": "Contentful",
-      "category": "backend-data",
-      "interesting": "false",
-      "collaborated": "true",
-      "experience": 4,
-      "confidence": 85,
-      "frequency": "weekly"
     },
     {
       "name": "REST API",
@@ -116,7 +107,7 @@
       "interesting": "true",
       "collaborated": "true",
       "experience": 5.5,
-      "confidence": 45,
+      "confidence": 55,
       "frequency": "monthly"
     },
     {
@@ -130,20 +121,11 @@
     },
 
     {
-      "name": "Docker",
-      "category": "infra",
-      "interesting": "true",
-      "collaborated": "false",
-      "experience": 0.5,
-      "confidence": 12,
-      "frequency": "weekly"
-    },
-    {
       "name": "Kubernetes",
       "category": "infra",
       "interesting": "true",
       "collaborated": "false",
-      "experience": 1,
+      "experience": 1.5,
       "confidence": 5,
       "frequency": "monthly"
     },
@@ -181,7 +163,7 @@
       "interesting": "false",
       "collaborated": "true",
       "experience": 3.5,
-      "confidence": 40,
+      "confidence": 50,
       "frequency": "weekly"
     },
 
@@ -199,7 +181,7 @@
       "category": "ci-cd",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 2.5,
+      "experience": 1.5,
       "confidence": 60,
       "frequency": "monthly"
     },
@@ -209,7 +191,7 @@
       "category": "tools",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 6,
+      "experience": 5.5,
       "confidence": 35,
       "frequency": "weekly"
     },
@@ -218,8 +200,8 @@
       "category": "tools",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 6,
-      "confidence": 74,
+      "experience": 5.5,
+      "confidence": 80,
       "frequency": "daily"
     },
 
@@ -229,7 +211,7 @@
       "interesting": "true",
       "collaborated": "false",
       "experience": 0.5,
-      "confidence": 25,
+      "confidence": 35,
       "frequency": "daily"
     },
     {
@@ -237,8 +219,8 @@
       "category": "practices",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 6,
-      "confidence": 82.5,
+      "experience": 4.75,
+      "confidence": 87.5,
       "frequency": "daily"
     },
     {
@@ -255,7 +237,7 @@
       "category": "practices",
       "interesting": "true",
       "collaborated": "true",
-      "experience": 5.5,
+      "experience": 5,
       "confidence": 80,
       "frequency": "daily"
     },
