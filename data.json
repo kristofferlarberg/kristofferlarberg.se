@@ -132,7 +132,7 @@
     {
       "name": "AWS",
       "category": "infra",
-      "interesting": "true",
+      "interesting": "false",
       "collaborated": "true",
       "experience": 3.5,
       "confidence": 25,
