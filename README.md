@@ -18,3 +18,7 @@ All skills are also tagged with `Extra interesting` and `Collaborated` where thi
 ## Progressive enhancement
 
 The site is statically generated and all interactive functionality (filter options) is rendered only when JavaScript is avalable in the users browser.
+
+## Some further reading
+- https://lnkd.in/p/dFrpQYUf
+- https://lnkd.in/p/dQY3qFKm
